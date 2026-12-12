@@ -38,5 +38,9 @@ I care about performance and clean code that's still easy to read. I'd rather bu
   </a>
 </p>
 
-
+<p align="center">
+  <a href="https://github.com/SwankyMan88/Smolder">
+    <img src="social-preview.png" alt="Smolder" width="50%" />
+  </a>
+</p>
  
